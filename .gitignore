@@ -1,0 +1,14 @@
+email_config.json
+schwab_config.json
+token.json
+schwab_token*
+trades.csv
+*.env
+
+__pycache__/
+*.pyc
+trades_20*.md
+preview_20*.md
+trades_stage4_backup.csv
+.claude/settings.local.json
+.vscode/
